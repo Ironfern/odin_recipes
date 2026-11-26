@@ -1,0 +1,1 @@
+This is my first project on the Odin Project. I'm still getting familiar with git and I'm having to look up instructions to remember.
